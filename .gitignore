@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Temporary Files
+temp.jpg
+digit.png
+
+# macOS
+.DS_Store

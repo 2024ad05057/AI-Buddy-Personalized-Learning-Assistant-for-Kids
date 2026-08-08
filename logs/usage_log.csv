@@ -1,0 +1,13 @@
+Timestamp,Feature,Prompt,Response Time,Status
+2026-08-07 23:54:01,Kids Chatbot,Lion,4.2,Success
+2026-08-07 23:54:14,Story Generator,tiger,2.62,Success
+2026-08-07 23:54:32,Quiz Generator,solar system,3.55,Success
+2026-08-07 23:54:51,Object Learning,temp.jpg,2.94,Success
+2026-08-08 18:01:23,Kids Chatbot,what is sun?,4.04,Success
+2026-08-08 18:03:18,Story Generator,apple,4.69,Success
+2026-08-08 18:05:32,Quiz Generator,earth,4.27,Success
+2026-08-08 18:10:25,Object Learning,temp.jpg,3.45,Success
+2026-08-08 18:11:13,Kids Chatbot,Lion,3.89,Success
+2026-08-08 18:11:32,Story Generator,lion,4.43,Success
+2026-08-08 18:11:42,Quiz Generator,solar system,4.8,Success
+2026-08-08 18:40:54,Story Generator,jeep,4.18,Success

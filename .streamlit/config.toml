@@ -1,0 +1,11 @@
+[theme]
+primaryColor="#2563eb"
+backgroundColor="#ffffff"
+secondaryBackgroundColor="#f5f7fb"
+textColor="#262730"
+
+#st.set_page_config(
+#    page_title="AI Buddy",
+#    page_icon="🤖",
+#    layout="wide"
+#)
