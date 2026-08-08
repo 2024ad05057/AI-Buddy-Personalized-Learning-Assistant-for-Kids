@@ -9,9 +9,9 @@ venv/
 __pycache__/
 *.pyc
 
+# macOS
+.DS_Store
+
 # Temporary Files
 temp.jpg
 digit.png
-
-# macOS
-.DS_Store
